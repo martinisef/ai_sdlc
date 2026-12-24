@@ -34,11 +34,11 @@
     "docs:media": "bash scripts/media/build.sh"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "@playwright/test": "^1.65.0",
-    "@types/node": "^24.0.0",
+    "@changesets/cli": "^3.2.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
     "esbuild": "^0.28.2",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitepress": "^1.6.4"
   },
   "overrides": {
